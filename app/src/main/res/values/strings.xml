@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Diagnosa AC</string>
+    <string name="nav_diagnosa">Diagnosa</string>
+    <string name="nav_komponen">Komponen</string>
+    <string name="nav_manual">Manual Book</string>
+    <string name="cd_reset_gejala">Reset pilihan gejala</string>
+    <string name="cd_kembali">Kembali</string>
+    <string name="cd_cari">Cari</string>
+    <string name="cd_hapus_cari">Hapus pencarian</string>
+    <string name="cd_gambar_komponen">Ilustrasi komponen AC</string>
+    <string name="cd_tutup_panduan">Tutup</string>
+</resources>

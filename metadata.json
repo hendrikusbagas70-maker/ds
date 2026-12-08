@@ -1,0 +1,6 @@
+{
+  "name": "Diagnosa AC",
+  "description": "Aplikasi analisis kerusakan AC berdasarkan gejala yang dipilih, lengkap dengan komponen yang harus diperbaiki atau diganti, gambar komponen, merek AC, serta manual book langkah demi langkah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
